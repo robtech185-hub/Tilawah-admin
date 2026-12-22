@@ -1,0 +1,278 @@
+<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>لوحة التحكم الشاملة | تلاوة</title><meta name="robots" content="noindex"><link rel="icon" href="assets/icon-192.png">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@700;800&family=Tajawal:wght@400;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--blue:#0a418b;--deep:#061c42;--gold:#d9a02a;--ink:#13233f;--mute:#64748b;--bg:#f3f5fa}*{box-sizing:border-box}body{margin:0;background:var(--bg);font-family:Tajawal,sans-serif;color:var(--ink)}
+.top{position:sticky;top:0;z-index:5;background:var(--deep);color:#fff;display:flex;align-items:center;gap:10px;padding:12px 16px}.top b{font:800 1.1rem Cairo;flex:1}
+button,.b{font:inherit;cursor:pointer;border:0;border-radius:12px;padding:9px 14px;background:var(--gold);color:#3a2a00;font-weight:800}.b2{background:#e8edf6;color:var(--blue)}.bd{background:#fde7e5;color:#b42318}.top button{background:#ffffff22;color:#fff}
+.tabs{display:flex;gap:8px;overflow-x:auto;padding:12px 16px;background:#fff;border-bottom:1px solid #e1e7f2}.tabs button{white-space:nowrap;background:#eef1f8;color:var(--blue)}.tabs button.on{background:var(--blue);color:#fff}
+main{max-width:1200px;margin:0 auto;padding:16px}.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px}.st{background:#fff;border-radius:16px;padding:14px;box-shadow:0 4px 16px #061c4210}.st b{display:block;font:800 1.7rem Cairo;color:var(--blue)}.st span{color:var(--mute);font-size:.85rem}
+.card{background:#fff;border-radius:16px;padding:16px;margin-top:14px;box-shadow:0 4px 16px #061c4210}.card h3{margin:0 0 10px;color:var(--blue)}.bars{display:flex;align-items:flex-end;gap:5px;height:120px}.bars i{flex:1;background:linear-gradient(var(--gold),#f3c64a);border-radius:5px 5px 0 0;position:relative;min-height:3px}.bars i s{position:absolute;top:-17px;inset-inline:0;text-align:center;font:700 .7rem Tajawal;text-decoration:none;color:var(--mute)}
+.tw{overflow:auto;max-height:68vh;background:#fff;border-radius:14px}table{border-collapse:collapse;width:100%;font-size:.86rem}th,td{padding:8px 10px;border-bottom:1px solid #edf0f6;text-align:right;white-space:nowrap;max-width:240px;overflow:hidden;text-overflow:ellipsis}th{position:sticky;top:0;background:#f6f8fc}
+.bar{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:10px;align-items:center}.bar input{flex:1;min-width:160px}input,select,textarea{font:inherit;padding:9px 12px;border:2px solid #dbe2ef;border-radius:12px;width:100%;background:#fff}
+.ov{position:fixed;inset:0;background:#000a;display:grid;place-items:center;padding:14px;z-index:20}.md{background:#fff;border-radius:18px;padding:18px;width:min(560px,100%);max-height:90vh;overflow:auto}.md label{display:block;font-weight:800;margin:10px 0 3px;font-size:.88rem}.err{color:#b42318;font-weight:700;min-height:20px}.mut{color:var(--mute)}.tag{padding:2px 9px;border-radius:99px;background:#e7f0ff;color:var(--blue);font-weight:800;font-size:.78rem}
+.login{max-width:380px;margin:12vh auto;background:#fff;padding:24px;border-radius:20px;box-shadow:0 14px 40px #061c4222}.login h1{color:var(--blue);margin:0 0 14px;text-align:center}
+</style><style>.card{border-radius:16px;box-shadow:0 4px 18px #2a14601a;margin-bottom:14px}.st{border-radius:14px;border-top:4px solid #d9a02b;text-align:center}.st b{display:block;font-size:1.6rem;color:#3b1d8a}td,th{padding:8px;text-align:right;border-bottom:1px solid #8883}.sw{position:fixed;bottom:14px;left:14px;z-index:50;background:#3b1d8a;color:#fff;padding:10px 16px;border-radius:30px;text-decoration:none}#tb{display:block;padding:8px}#tb section{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:8px}#tb h6{width:100%;margin:4px 0;font-size:.8rem;opacity:.65}#tb a{color:inherit;text-decoration:none;padding:8px 12px}@media(min-width:900px){#tb{float:right;width:220px}#tb section{flex-direction:column}#tb button,#tb a{text-align:right;width:100%}#mn{margin-right:236px}}</style><style>.ks{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin-bottom:14px}.k{background:#fff;color:#081c44;border:1px solid #e3e9f4;border-radius:16px;padding:14px}.k span,.k small{display:block;color:#66718a;font-size:.8rem}.k b{font-size:1.7rem}.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:14px}.ch{display:flex;align-items:flex-end;gap:4px;height:170px}.ch div{flex:1;text-align:center;min-width:0}.ch i{display:block;background:linear-gradient(#3b73c4,#0a418b);border-radius:6px 6px 0 0;min-height:2px}.ch s{text-decoration:none;font-size:.65rem}.ch small{display:block;font-size:.65rem}.pie{width:150px;aspect-ratio:1;border-radius:50%;margin:auto;mask:radial-gradient(transparent 45%,#000 46%)}.lg{display:flex;align-items:center;gap:8px}.lg b{margin-inline-start:auto}.lg em{width:12px;height:12px;border-radius:4px}.todo{display:block;width:100%;text-align:right;font:inherit;background:#fff7e0;color:#081c44;border:0;border-radius:12px;padding:12px;margin-top:8px}@media(max-width:899px){#tb section{flex-wrap:nowrap;overflow-x:auto}#tb h6{display:none}#tb section>*{flex:none}}</style><style>
+body{background:#eef2fb}.top{background:linear-gradient(90deg,#061c42,#0a2a63);border-bottom:3px solid #d9a02a}
+#tb{display:flex;gap:6px;overflow-x:auto;background:#061c42;padding:10px}
+#tb section{display:contents}#tb h6{display:none;color:#f6cd6b}
+#tb button,#tb a{flex:none;background:#ffffff14;color:#dbe6fb;border-radius:12px}
+#tb button.on{background:linear-gradient(90deg,#f6cd6b,#d9a02a);color:#14213a}
+body:has(#tb [data-t=""].on) #mn::before{content:"لوحة إدارة تلاوة\A منصة لنشر القرآن الكريم وتعليمه";white-space:pre-line;display:block;text-align:center;color:#fff;font:800 1.25rem/2 Cairo,sans-serif;padding:24px 10px;margin-bottom:14px;border-radius:18px;border-bottom:3px solid #d9a02a;background:linear-gradient(90deg,#061c42d9,#0a418b99),url("../assets/banner.jpg") center/cover,#0a2a63}
+#mn>.ks:has(.k){grid-template-columns:repeat(2,minmax(0,1fr))}
+#mn>.ks .k{color:#fff;border:0;background:linear-gradient(135deg,#16803c,#5a9e16);box-shadow:0 8px 18px #0a418b33}
+#mn>.ks .k span,#mn>.ks .k small{color:#fff}
+#mn>.ks .k:nth-child(2){background:linear-gradient(135deg,#1d4ed8,#0891b2)}
+#mn>.ks .k:nth-child(3){background:linear-gradient(135deg,#5b21b6,#7c3aed)}
+#mn>.ks .k:nth-child(4){background:linear-gradient(135deg,#c2410c,#d98b06)}
+.card{border-radius:18px;box-shadow:0 6px 18px #0a418b14}.card h3{color:#061c42;border-inline-start:5px solid #d9a02a;padding-inline-start:10px}
+.card .ks .k{background:#f3f6fd;text-align:center}
+.lg{border-top:1px solid #e3e8f0;padding-top:8px}
+@media(min-width:900px){#mn>.ks:has(.k){grid-template-columns:repeat(4,minmax(0,1fr))}
+#tb{display:block;float:right;width:220px;min-height:calc(100vh - 62px);overflow:visible}#tb section{display:flex;flex-direction:column}#tb h6{display:block}#mn{margin-right:220px;max-width:none}}
+</style><style>/* ===== تصميم «المرصد» ===== */
+:root{--night:#07152f;--lapis:#1443a3;--tile:#0e9f9a;--gold:#e0ad3f;--paper:#eef1f8;--line:#dde4f2;
+--star:polygon(50% 0,64.6% 14.6%,85.4% 14.6%,85.4% 35.4%,100% 50%,85.4% 64.6%,85.4% 85.4%,64.6% 85.4%,50% 100%,35.4% 85.4%,14.6% 85.4%,14.6% 64.6%,0 50%,14.6% 35.4%,14.6% 14.6%,35.4% 14.6%)}
+body{background:var(--paper) repeating-conic-gradient(from 45deg,#1443a306 0 25%,transparent 0 50%) 0 0/44px 44px;font-variant-numeric:tabular-nums}
+.top{background:var(--night);border-bottom:2px solid var(--gold)}.top b::before{content:"";display:inline-block;width:22px;height:22px;margin-inline-end:10px;vertical-align:-4px;background:var(--gold);clip-path:var(--star)}
+button,input,select{transition:border-color .15s,background .15s}button:focus-visible,input:focus-visible,th:focus-visible{outline:3px solid var(--tile);outline-offset:2px}
+#tb{background:var(--night)}#tb button{background:transparent;border:1px solid #ffffff1f;text-align:right}#tb button:hover{border-color:var(--gold)}#tb button.on{background:var(--gold);border-color:var(--gold);color:var(--night)}
+#tbq{flex:none;width:150px;background:#ffffff12;border:1px solid #ffffff30;color:#fff;margin-bottom:6px}
+@media(min-width:900px){#tb{width:240px}#mn{margin-right:240px;padding:22px}#tb section{gap:5px;margin-bottom:10px}#tbq{width:100%}}
+.card{border:1px solid var(--line);border-radius:6px 22px;box-shadow:0 10px 30px #07152f0d}
+.card h3{border:0;padding:0;display:flex;align-items:center;gap:8px}.card h3::before{content:"";width:14px;height:14px;background:var(--gold);clip-path:var(--star)}
+#mn>.ks .k,#mn>.ks .k:nth-child(n){position:relative;overflow:hidden;background:var(--night);border:1px solid #e0ad3f66;border-radius:6px 24px;box-shadow:0 12px 26px #07152f30}
+#mn>.ks .k::after{content:"";position:absolute;left:-26px;bottom:-26px;width:96px;height:96px;background:var(--c,var(--gold));opacity:.28;clip-path:var(--star)}
+#mn>.ks .k:nth-child(2){--c:#2dd4bf}#mn>.ks .k:nth-child(3){--c:#60a5fa}#mn>.ks .k:nth-child(4){--c:#fb7185}
+#mn>.ks .k b{font:800 2.1rem Cairo;color:var(--c,var(--gold))}
+.card .ks .k{background:#f7f9fe;border:1px solid var(--line);border-bottom:3px solid var(--tile);border-radius:12px}
+.todo{border:1px solid var(--line);border-inline-start:5px solid var(--gold)}
+.svgc{width:100%;height:auto;display:block}.svgc text{font:700 11px Tajawal;fill:#64748b}.svgc .v{fill:var(--night)}
+.pie{position:relative;-webkit-mask:radial-gradient(circle,transparent 54%,#000 55%);mask:radial-gradient(circle,transparent 54%,#000 55%)}
+.bar{background:#fff;padding:12px;border:1px solid var(--line);border-radius:6px 20px}.bar>b{font:800 1.15rem Cairo;color:var(--night)}
+.cnt{background:var(--night);color:var(--gold);border-radius:99px;padding:3px 12px;font-weight:800}
+.tw{border:1px solid #c9d4ea;border-radius:16px;box-shadow:0 14px 34px #07152f14}
+table{border-collapse:separate;border-spacing:0;font-size:.9rem}
+th{background:var(--night);color:#fff;cursor:pointer;border-bottom:3px solid var(--gold);padding:13px 12px;z-index:2}th[aria-sort]{color:var(--gold)}
+td{padding:11px 12px;border-bottom:1px solid var(--line);border-left:1px solid #edf1f9}tbody tr:nth-child(even){background:#f6f8fd}tbody tr:hover{background:#fff6df}
+td button{padding:5px 11px;border-radius:8px;border:1px solid currentColor}
+.pill{display:inline-block;border-radius:99px;padding:2px 11px;font-weight:800;font-size:.8rem;background:#e8edf6;color:var(--lapis)}.ok{background:#dcf7ec;color:#0b7a53}.no{background:#fde7e5;color:#b42318}.wt{background:#fff1cc;color:#8a5a00}
+.id{font-family:monospace;color:#64748b}.compact td{padding:4px 8px}
+@media(max-width:700px){.tw{max-height:none;background:none;border:0;box-shadow:none}table,tbody,tr,td{display:block;width:100%}thead{display:none}
+tbody tr,tbody tr:nth-child(even){background:#fff;border:1px solid var(--line);border-top:4px solid var(--night);border-radius:14px;margin-bottom:12px;overflow:hidden}
+td{display:flex;justify-content:space-between;gap:12px;white-space:normal;max-width:none;text-align:left;overflow-wrap:anywhere;border-left:0}
+td::before{content:attr(data-l);color:#64748b;font-weight:800;flex:none}td.act{justify-content:flex-start;flex-wrap:wrap;background:#f6f8fd}}
+</style></head><body><div id="app"></div>
+<script src="config.js"></script><script src="dialog.js"></script><script src="accounts.js"></script><script src="icons.js"></script>
+<script>
+(function () {
+  const C = window.TILAWA_CONFIG, T = window.TLA, esc = T.esc, $ = (s, r = document) => r.querySelector(s), app = $("#app"); let sb;
+  const TB = [["tl_teachers", "المعلمون", ["user_id"]], ["tl_parents", "أولياء الأمور", ["user_id"]], ["tl_students", "الطلاب", ["user_id"]], ["tl_links", "ربط الطلاب بالمعلمين", ["id"]], ["tl_parent_links", "ربط أولياء الأمور", ["parent_id", "student_id"]], ["tl_lessons", "الحصص", ["id"]], ["tl_reports", "تقييمات الحصص", ["id"]], ["tl_exams", "الاختبارات", ["id"]], ["tl_exam_results", "نتائج الاختبارات", ["id"]], ["tl_assess_questions", "بنك أسئلة تقييم المعلمين", ["id"]], ["tl_assess_attempts", "محاولات اختبار المعلمين", ["id"]], ["tl_certificates", "الشهادات", ["id"]], ["tl_pride_messages", "رسائل الفخر", ["id"]], ["tl_messages", "الدردشة", ["id"]], ["tl_payments", "المدفوعات والاشتراكات", ["id"]], ["tl_purchases", "مشتريات الكتب", ["id"]], ["tl_orders", "طلبات الكتب", ["id"]], ["tl_items", "الكتب والمحتوى", ["id"]], ["tl_ads", "الإعلانات", ["id"]]];
+  const PROF = ["tl_teachers", "tl_parents", "tl_students"], PG = 50;
+  const num = n => new Intl.NumberFormat("ar-EG").format(n || 0), dt = d => d ? new Date(d).toLocaleString("ar-EG", { day: "numeric", month: "short", hour: "numeric", minute: "2-digit" }) : "—";
+  const cnt = async t => { const r = await sb.from(t).select("*", { count: "exact", head: true }); return r.error ? null : r.count; };
+
+  function login(msg) {
+    app.innerHTML = `<div class="login"><h1>لوحة تحكم تلاوة</h1><label>البريد</label><input id="e" type="email" dir="ltr" value="${esc(C.EMAIL || "")}"><label>كلمة المرور</label><input id="p" type="password"><div class="err" id="er">${esc(msg || "")}</div><button id="go" style="width:100%">دخول</button></div>`;
+    const go = async () => { $("#go").disabled = true; const { data, error } = await sb.auth.signInWithPassword({ email: $("#e").value.trim(), password: $("#p").value }); if (error) { $("#er").textContent = T.authErr(error.message); $("#go").disabled = false; } else gate(data.user); };
+    $("#go").onclick = go; $("#p").onkeydown = e => e.key === "Enter" && go();
+  }
+  async function gate(u) { if ((u.email || "").toLowerCase() !== String(C.EMAIL || "").toLowerCase()) { await sb.auth.signOut(); return login("هذا الحساب ليس حساب الأدمن"); } shell(); }
+  function shell() {
+    app.innerHTML = `<div class="top"><b>لوحة التحكم الشاملة</b><button id="rf">تحديث</button><button id="lo">خروج</button></div><div class="tabs" id="tb"></div><main id="mn"></main>`;
+    const G = [["👥 المستخدمون", /teachers|parents|students|links|profiles/], ["📚 التعليم", /lesson|report|exam|cert|pride|message|rating|assess/], ["💰 المالية والإعلانات", /pay|purchase|order|sub|plan|ads/], ["🗂 أخرى", /./]];
+    const used = new Set(), btn = t => `<button data-t="${t[0]}">${t[1]}</button>`;
+    $("#tb").innerHTML = `<section><h6>الرئيسية</h6><button data-t="">📊 نظرة عامة والأرباح</button><button data-t="__creds">🛡️ مراجعة مؤهلات المعلمين</button><button data-t="__idv">🪪 مراجعة هوية المعلمين</button><button data-t="__cls">🕌 إعدادات الحصة والأذان</button></section>` + G.map(([n, re]) => {
+      const l = TB.filter(t => !used.has(t[0]) && re.test(t[0])); l.forEach(t => used.add(t[0]));
+      return l.length ? `<section><h6>${n}</h6>${l.map(btn).join("")}</section>` : "";
+    }).join("");
+    $("#tb").insertAdjacentHTML("afterbegin", '<input id="tbq" type="search" placeholder="ابحث عن قسم…" aria-label="ابحث عن قسم">');
+    $("#tbq").oninput = e => $("#tb").querySelectorAll("button").forEach(b => b.hidden = !b.textContent.includes(e.target.value.trim()));
+    const open = t => { $("#tb").querySelectorAll("button").forEach(b => b.classList.toggle("on", b.dataset.t === t)); cur = t; t === "__creds" ? creds() : t === "__idv" ? idv() : t === "__cls" ? clsSet() : t ? grid(t, 0, "") : overview(); };
+    let cur = ""; $("#tb").querySelectorAll("button").forEach(b => b.onclick = () => open(b.dataset.t)); $("#rf").onclick = () => open(cur); $("#lo").onclick = async () => { await sb.auth.signOut(); login(); }; open("");
+  }
+  async function overview() {
+    const mn = $("#mn"); mn.innerHTML = '<p class="mut">جارٍ التحميل…</p>';
+    const since = new Date(Date.now() - 14 * 864e5).toISOString(), S = ["tl_teachers", "tl_parents", "tl_students"];
+    const [cs, sg, pay, tsub, psub, pend, apend, last] = await Promise.all([Promise.all(TB.map(t => cnt(t[0]))), Promise.all(S.map(t => sb.from(t).select("created_at").gte("created_at", since).limit(1000))),
+      sb.from("tl_payments").select("amount,kind,status,created_at,title").order("created_at", { ascending: false }).limit(1000), sb.from("tl_teachers").select("subscription_ends_at,subscription_plan").limit(1000), sb.from("tl_parents").select("subscription_ends_at,subscription_plan").limit(1000),
+      sb.from("tl_teachers").select("*", { count: "exact", head: true }).eq("status", "pending"), sb.from("tl_ads").select("*", { count: "exact", head: true }).eq("status", "pending"),
+      Promise.all(S.map(t => sb.from(t).select("full_name,created_at").order("created_at", { ascending: false }).limit(5)))]);
+    const P = (pay.data || []).filter(x => x.status === "paid"), tot = P.reduce((a, x) => a + Number(x.amount), 0), now = Date.now(), subs = [...(tsub.data || []), ...(psub.data || [])];
+    const act = subs.filter(s => s.subscription_ends_at && new Date(s.subscription_ends_at) > now), trial = act.filter(s => s.subscription_plan === "trial_3d").length, exp = subs.filter(s => s.subscription_ends_at && new Date(s.subscription_ends_at) <= now).length, soon = act.filter(s => new Date(s.subscription_ends_at) - now < 2 * 864e5).length;
+    const days = [...Array(14)].map((_, i) => new Date(Date.now() - (13 - i) * 864e5).toISOString().slice(0, 10)), by = Object.fromEntries(days.map(d => [d, 0])); sg.forEach(r => (r.data || []).forEach(x => { const d = x.created_at.slice(0, 10); if (d in by) by[d]++; }));
+    const mx = Math.max(1, ...Object.values(by)), rec = last.flatMap((r, i) => (r.data || []).map(x => ({ ...x, k: ["معلم", "ولي أمر", "طالب"][i] }))).sort((a, b) => b.created_at.localeCompare(a.created_at)).slice(0, 8);
+    const card = (n, v) => `<div class="st"><b>${typeof v === "number" ? num(v) : v}</b><span>${n}</span></div>`;
+    const ads = (await sb.from("tl_ads").select("order_id,title,amount,created_at").eq("paid", true).limit(1000)).data || [];
+    const adRows = [...new Map(ads.map(x => [x.order_id, x])).values()].map(x => ({ ...x, kind: "إعلان", status: "paid" }));
+    const all = [...P, ...adRows].sort((x, y) => String(y.created_at).localeCompare(String(x.created_at)));
+    const sum = l => l.reduce((n, x) => n + Number(x.amount), 0);
+    const months = [...Array(6)].map((_, i) => { const d = new Date(); d.setDate(1); d.setMonth(d.getMonth() - 5 + i); return d; });
+    const mv = months.map(d => sum(all.filter(x => String(x.created_at).slice(0, 7) === d.toISOString().slice(0, 7))));
+    const cur = mv[5], prev = mv[4], delta = prev ? Math.round((cur - prev) / prev * 100) : null;
+    const NAMES = { "إعلان": "الإعلانات", certificate: "الشهادات", pride: "رسائل الفخر" };
+    const src = {}; all.forEach(x => { const k = NAMES[x.kind] || "الاشتراكات وغيرها"; src[k] = (src[k] || 0) + Number(x.amount); });
+    const col = ["#0a418b", "#d9a02b", "#1f9d74", "#8b5cf6"], total = sum(all);
+    let at = 0; const stops = Object.values(src).map((v, i) => `${col[i]} ${at}% ${at += v / (total || 1) * 100}%`).join(",");
+    const bars = (vals, labels) => {
+      const m = Math.max(1, ...vals), W = 360, step = (W - 36) / vals.length, X = i => W - 36 - step * (i + .5), Y = v => 160 - v / m * 130;
+      const grid = [0, .5, 1].map(f => `<line x1="0" x2="${W - 36}" y1="${Y(m * f)}" y2="${Y(m * f)}" stroke="#dde4f2" stroke-dasharray="4"/><text x="${W - 16}" y="${Y(m * f) + 4}" text-anchor="middle">${num(Math.round(m * f))}</text>`).join("");
+      return `<svg class="svgc" viewBox="0 0 ${W} 186" direction="ltr" role="img">${grid}${vals.map((v, i) => `<rect x="${X(i) - step * .3}" y="${Y(v)}" width="${step * .6}" height="${160 - Y(v)}" rx="4" fill="${i === vals.length - 1 ? "#e0ad3f" : "#1443a3"}"><title>${labels[i]}: ${num(v)}</title></rect>${v ? `<text class="v" x="${X(i)}" y="${Y(v) - 5}" text-anchor="middle">${num(v)}</text>` : ""}<text x="${X(i)}" y="178" text-anchor="middle">${labels[i]}</text>`).join("")}</svg>`;
+    };
+    const kpi = (n, v, h) => `<div class="k"><span>${n}</span><b>${num(v)}</b><small>${h}</small></div>`;
+    const cpend = await sb.from("tl_teachers").select("*", { count: "exact", head: true }).eq("cred_status", "pending");
+    const todo = [[cpend.count, "معلمون أرسلوا مؤهلاتهم للمراجعة", "__creds"], [pend.count, "معلمون ينتظرون الاعتماد", "tl_teachers"], [apend.count, "إعلانات تنتظر المراجعة", "tl_ads"], [soon, "اشتراكات تنتهي خلال يومين", "tl_teachers"]].filter(x => x[0]);
+    mn.innerHTML = `<div class="ks">${kpi("إيراد هذا الشهر (جنيه)", cur, delta === null ? "لا توجد مقارنة بعد" : `${delta >= 0 ? "▲" : "▼"} ${Math.abs(delta)}% عن الشهر الماضي كاملًا`)}${kpi("إجمالي الإيراد (جنيه)", total, `${num(all.length)} عملية مدفوعة`)}${kpi("اشتراكات سارية", act.length, `منها ${num(trial)} تجريبية`)}${kpi("اشتراكات منتهية", exp, "تحتاج متابعة للتجديد")}</div>
+    <div class="card"><h3>يحتاج قرارك</h3>${todo.map(x => `<button class="todo" data-go="${x[2]}"><b>${num(x[0])}</b> ${x[1]} ←</button>`).join("") || '<p class="mut">لا توجد طلبات معلّقة</p>'}</div>
+    <div class="two"><div class="card"><h3>الإيراد الشهري (6 أشهر)</h3>${bars(mv, months.map(d => d.toLocaleDateString("ar-EG", { month: "short" })))}</div>
+    <div class="card"><h3>مصادر الإيراد</h3>${total ? `<div class="pie" style="background:conic-gradient(${stops})"></div>${Object.entries(src).map(([k, v], i) => `<p class="lg"><em style="background:${col[i]}"></em>${k}<b>${num(v)} (${Math.round(v / total * 100)}%)</b></p>`).join("")}` : '<p class="mut">لا توجد إيرادات بعد</p>'}</div></div>
+    <div class="card"><h3>التسجيلات الجديدة (14 يومًا)</h3>${bars(days.map(d => by[d]), days.map(d => d.slice(8)))}</div>
+    <div class="card"><h3>المستخدمون والمحتوى</h3><div class="ks">${TB.map((t, i) => kpi(t[1], cs[i] ?? 0, "")).join("")}</div></div>
+    <div class="card"><h3>آخر المدفوعات</h3>${all.slice(0, 8).map(x => `<p class="lg">${esc(x.title || x.kind)}<b>${num(Number(x.amount))} — ${dt(x.created_at)}</b></p>`).join("") || '<p class="mut">لا توجد مدفوعات</p>'}</div>`;
+    mn.querySelectorAll("[data-go]").forEach(b => b.onclick = () => $(`#tb [data-t="${b.dataset.go}"]`)?.click());
+  }
+  /* ===== مراجعة مؤهلات المعلمين (الخطوة 1) ===== */
+  const CK = { ijaza: "إجازة في القرآن الكريم", qiraat: "إجازة في القراءات", quran_sciences: "علوم القرآن والتجويد", degree: "شهادة علمية", other: "دورة أو شهادة أخرى" }, CSL = { pending: "قيد المراجعة", rejected: "مرفوض", approved: "معتمد" };
+  async function clsSet() {
+    const mn = $("#mn"); mn.innerHTML = '<p class="mut">جارٍ التحميل…</p>';
+    const r = await sb.from("tl_class_settings").select("key,value"); if (r.error) return mn.innerHTML = `<p class="err">${esc(r.error.message)}</p><p class="mut">شغّل ملف sql/03_classroom.sql في Supabase أولًا.</p>`;
+    const set = {}; (r.data || []).forEach(x => { set[x.key] = x.value; }); const url = set.adhan_url || "", on = set.adhan_enabled !== "false";
+    mn.innerHTML = `<div class="bar"><b>🕌 إعدادات الحصة والأذان</b></div><div class="card"><h3 style="margin:0 0 8px">ملف الأذان</h3>
+      <p class="mut">يُشغَّل عند استراحة الصلاة في الحصة. الملف الحالي: ${url ? "ملف مرفوع من الإدارة" : "الافتراضي المرفق مع التطبيق"}.</p>
+      <audio controls preload="none" style="width:100%;margin:8px 0" src="${esc(url || "assets/adhan.mp3")}"></audio>
+      <label>رفع ملف MP3 جديد (حتى 12 ميجابايت)</label><input type="file" id="adf" accept="audio/mpeg,.mp3"><div class="err" id="ade"></div>
+      <div class="bar" style="margin-top:10px"><button id="adu">رفع واعتماد الملف</button><button class="b2" id="adr">العودة للملف الافتراضي</button></div></div>
+      <div class="card"><label style="display:flex;gap:10px;align-items:center"><input type="checkbox" id="ado" ${on ? "checked" : ""}> تشغيل الأذان تلقائيًا عند استراحة الصلاة لجميع الحصص</label></div>`;
+    const er = t => $("#ade").textContent = t;
+    $("#adu").onclick = async () => {
+      const f = $("#adf").files[0]; if (!f) return er("اختر ملف MP3 أولًا");
+      if (!/\.mp3$/i.test(f.name) || (f.type && f.type !== "audio/mpeg")) return er("المسموح ملف MP3 فقط");
+      if (f.size > 12 * 1024 * 1024) return er("الحجم الأقصى 12 ميجابايت");
+      $("#adu").disabled = true; er("جارٍ الرفع…");
+      const path = "adhan/adhan-" + Date.now() + ".mp3", up = await sb.storage.from("tl-media").upload(path, f, { contentType: "audio/mpeg", cacheControl: "3600" });
+      if (up.error) { $("#adu").disabled = false; return er(up.error.message); }
+      const pub = sb.storage.from("tl-media").getPublicUrl(path).data.publicUrl, sv = await sb.rpc("tl_class_set_setting", { p_key: "adhan_url", p_value: pub });
+      if (sv.error) { $("#adu").disabled = false; return er(sv.error.message); } clsSet();
+    };
+    $("#adr").onclick = async () => { const sv = await sb.rpc("tl_class_set_setting", { p_key: "adhan_url", p_value: "" }); if (sv.error) return er(sv.error.message); clsSet(); };
+    $("#ado").onchange = async e => { const sv = await sb.rpc("tl_class_set_setting", { p_key: "adhan_enabled", p_value: e.target.checked ? "true" : "false" }); if (sv.error) { er(sv.error.message); e.target.checked = !e.target.checked; } };
+  }
+  async function idv(flt = "pending") {
+    const IL = { pending: "قيد المراجعة", verified: "موثّق", rejected: "مرفوض", revoked: "أُلغي", legacy: "توثيق قديم بلا مراجعة" }, mn = $("#mn");
+    mn.innerHTML = '<p class="mut">جارٍ التحميل…</p>';
+    const [a, l] = await Promise.all([sb.from("tl_id_verifications").select("*").order("submitted_at", { ascending: false }).limit(300), sb.from("tl_teachers").select("user_id,full_name,country,id_verified_at").eq("id_legacy", true).eq("id_status", "verified")]);
+    if (a.error) return mn.innerHTML = `<p class="err">${esc(a.error.message)}</p><p class="mut">شغّل ملف sql/01_identity.sql في Supabase أولًا.</p>`;
+    const reqs = a.data || [], legacy = l.data || [], ids = [...new Set(reqs.map(x => x.teacher_id))];
+    const tn = {}; if (ids.length) { const t = await sb.from("tl_teachers").select("user_id,full_name,country").in("user_id", ids); (t.data || []).forEach(x => tn[x.user_id] = x); }
+    const n = k => k === "legacy" ? legacy.length : reqs.filter(x => x.status === k).length;
+    const rows = flt === "legacy" ? legacy.map(x => ({ teacher_id: x.user_id, legacy: true, name: x.full_name, country: x.country, at: x.id_verified_at })) : reqs.filter(x => x.status === flt).map(x => ({ ...x, name: (tn[x.teacher_id] || {}).full_name, country: (tn[x.teacher_id] || {}).country, at: x.submitted_at }));
+    mn.innerHTML = `<div class="bar"><b>🪪 مراجعة هوية المعلمين</b>${["pending", "verified", "rejected", "revoked", "legacy"].map(k => `<button class="${k === flt ? "" : "b2"}" data-f="${k}">${IL[k]} (${num(n(k))})</button>`).join("")}</div>` +
+      (rows.length ? rows.map((x, i) => `<div class="card"><div class="bar" style="margin:0"><b>${esc(x.name || "معلم")}</b>${x.country ? `<span class="tag">${esc(x.country)}</span>` : ""}<span class="mut">${dt(x.at)}</span><button data-r="${i}" style="margin-inline-start:auto">${x.status === "pending" ? "مراجعة الطلب" : "عرض / إجراء"}</button></div>${x.reason ? `<p class="mut" style="margin:8px 0 0">السبب: ${esc(x.reason)}</p>` : ""}${x.reviewed_by ? `<p class="mut" style="margin:4px 0 0">بواسطة: ${esc(x.reviewed_by)} • ${dt(x.reviewed_at)}</p>` : ""}</div>`).join("") : '<p class="mut">لا توجد طلبات في هذه الحالة</p>');
+    mn.querySelectorAll("[data-f]").forEach(b => b.onclick = () => idv(b.dataset.f));
+    mn.querySelectorAll("[data-r]").forEach(b => b.onclick = () => reviewId(rows[+b.dataset.r], () => idv(flt)));
+  }
+  async function reviewId(x, done) {
+    const ov = document.createElement("div"); ov.className = "ov"; ov.innerHTML = `<div class="md"><h3>${esc(x.name || "معلم")}</h3><p class="mut">جارٍ تحميل الصورتين…</p></div>`; document.body.appendChild(ov);
+    let imgs = "";
+    if (!x.legacy) { const u = await Promise.all([x.front_path, x.back_path].map(p => sb.storage.from("tl-identity").createSignedUrl(p, 300))); imgs = u.map((r, i) => r.data && r.data.signedUrl ? `<p class="mut" style="margin:8px 0 2px">${i ? "ظهر البطاقة" : "وجه البطاقة"}</p><a href="${esc(r.data.signedUrl)}" target="_blank" rel="noopener"><img src="${esc(r.data.signedUrl)}" alt="" style="max-width:100%;border-radius:12px"></a>` : '<p class="err">تعذّر فتح الصورة</p>').join(""); }
+    else imgs = '<p class="mut">وُثّق هذا الحساب تلقائيًا في النظام القديم دون مراجعة. أكّد التوثيق أو اسحبه.</p>';
+    const st = x.legacy ? "legacy" : x.status;
+    ov.innerHTML = `<div class="md"><h3>${esc(x.name || "معلم")}</h3>${imgs}<label>السبب (مطلوب عند الرفض أو سحب التوثيق)</label><textarea id="in" rows="3">${esc(x.reason || "")}</textarea><div class="err" id="ie"></div>
+      <div class="bar" style="margin-top:12px">${st === "pending" ? '<button id="ia">✅ توثيق</button><button class="bd" id="ir">رفض</button>' : ""}${st === "legacy" ? '<button id="ia">✅ تأكيد التوثيق</button>' : ""}${st === "verified" || st === "legacy" ? '<button class="bd" id="iv">سحب التوثيق</button>' : ""}<button class="b2" id="ix">إغلاق</button></div></div>`;
+    const act = async d => {
+      const note = $("#in", ov).value.trim(); if ((d === "rejected" || d === "revoked") && note.length < 3) return $("#ie", ov).textContent = "اكتب السبب أولًا";
+      const r = await sb.rpc("tl_idv_review", { p_teacher: x.teacher_id, p_decision: d, p_reason: note || null }); if (r.error) return $("#ie", ov).textContent = r.error.message; ov.remove(); done();
+    };
+    const g = k => $("#" + k, ov); if (g("ia")) g("ia").onclick = () => act("verified"); if (g("ir")) g("ir").onclick = () => act("rejected"); if (g("iv")) g("iv").onclick = () => act("revoked"); g("ix").onclick = () => ov.remove();
+  }
+  async function creds(flt = "pending") {
+    const mn = $("#mn"); mn.innerHTML = '<p class="mut">جارٍ التحميل…</p>';
+    const r = await sb.from("tl_teachers").select("*").neq("cred_status", "none").order("cred_submitted_at", { ascending: false }).limit(300);
+    if (r.error) return mn.innerHTML = `<p class="err">${esc(r.error.message)}</p><p class="mut">يوجد جدول ناقص في قاعدة البيانات. شغّل ملف check.sql في Supabase لمعرفة من يستدعيه.</p>`;
+    const all = r.data || [], n = k => all.filter(x => x.cred_status === k).length, rows = all.filter(x => x.cred_status === flt);
+    mn.innerHTML = `<div class="bar"><b>🛡️ مراجعة مؤهلات المعلمين</b>${["pending", "rejected", "approved"].map(k => `<button class="${k === flt ? "" : "b2"}" data-f="${k}">${CSL[k]} (${num(n(k))})</button>`).join("")}</div>` +
+      (rows.length ? rows.map(x => `<div class="card"><div class="bar" style="margin:0"><b>${esc(x.full_name)}</b>${x.country ? `<span class="tag">${esc(x.country)}</span>` : ""}<span class="mut">${dt(x.cred_submitted_at)}</span><button data-r="${esc(x.user_id)}" style="margin-inline-start:auto">مراجعة المستندات</button></div><p class="mut" style="margin:8px 0 0">${(x.riwayat || []).map(esc).join(" • ") || "لم يحدد روايات"}</p></div>`).join("") : '<p class="mut">لا توجد طلبات في هذه الحالة</p>');
+    mn.querySelectorAll("[data-f]").forEach(b => b.onclick = () => creds(b.dataset.f));
+    mn.querySelectorAll("[data-r]").forEach(b => b.onclick = () => reviewCreds(all.find(x => x.user_id === b.dataset.r), () => creds(flt)));
+  }
+  async function reviewCreds(t, done) {
+    const ov = document.createElement("div"); ov.className = "ov"; ov.innerHTML = `<div class="md"><h3>${esc(t.full_name)}</h3><p class="mut">جارٍ تحميل المستندات…</p></div>`; document.body.appendChild(ov);
+    const d = await sb.from("tl_teacher_creds").select("*").eq("teacher_id", t.user_id).order("created_at"), docs = d.data || [];
+    const urls = await Promise.all(docs.map(x => sb.storage.from("tl-credentials").createSignedUrl(x.file_path, 3600)));
+    const doc = (x, i) => { const u = urls[i].data && urls[i].data.signedUrl, pdf = /\.pdf$/i.test(x.file_path); return `<div class="card" style="margin:8px 0;padding:12px"><b>${esc(x.title)}</b><p class="mut" style="margin:4px 0">${CK[x.kind] || ""}${x.issuer ? " • " + esc(x.issuer) : ""}${x.year ? " • " + x.year : ""}</p>${u ? (pdf ? `<a href="${esc(u)}" target="_blank" rel="noopener">📄 فتح ملف PDF</a>` : `<a href="${esc(u)}" target="_blank" rel="noopener"><img src="${esc(u)}" alt="" style="max-width:100%;border-radius:12px"></a>`) : '<span class="err">تعذّر فتح الملف</span>'}</div>`; };
+    ov.innerHTML = `<div class="md"><h3>${esc(t.full_name)} <span class="tag">${CSL[t.cred_status] || ""}</span></h3>
+      <p class="mut">الروايات: ${(t.riwayat || []).map(esc).join(" • ") || "—"}</p><p class="mut">اختبارات التقييم: ${{ none: "لم يبدأ", in_progress: "جارية", passed: "اجتازها (" + (t.assess_stars ?? "—") + " نجوم)", banned: "🚫 مغلقة (3 خروجات)" }[t.assess_status || "none"]} • الخروج المسجّل: ${t.assess_exits || 0}/3${t.badge_banned ? " • ممنوع من الشارات" : ""}${Number(t.assess_max_stars) < 5 ? " • الحد الأعلى 4 نجوم" : ""}</p>${docs.map(doc).join("") || '<p class="mut">لا توجد مستندات</p>'}
+      <label>ملاحظة للمعلم (مطلوبة عند الرفض)</label><textarea id="cn" rows="3">${esc(t.cred_note || "")}</textarea><div class="err" id="ce"></div>
+      <div class="bar" style="margin-top:12px"><button id="ca">✅ اعتماد</button><button class="bd" id="cr">رفض</button><button class="b2" id="car">🔓 تصفير نتائج الاختبارات</button><button class="b2" id="cx">إغلاق</button></div></div>`;
+    const act = async st => {
+      const note = $("#cn", ov).value.trim(); if (st === "rejected" && !note) return $("#ce", ov).textContent = "اكتب سبب الرفض ليعرف المعلم ما المطلوب";
+      const x = await sb.rpc("tl_review_creds", { p_teacher: t.user_id, p_status: st, p_note: note || null }); if (x.error) return $("#ce", ov).textContent = x.error.message; ov.remove(); done();
+    };
+    $("#car", ov).onclick = async () => { if (!(await TLUI.confirm({ tone: "danger", title: "تصفير الاختبارات", text: "سيُحذف سجل محاولات هذا المعلم ويُرفع الحظر ويُصفَّر عداد الخروج، ثم يعيد الاختبارات من البداية.", ok: "تصفير", cancel: "إلغاء" }))) return; const x = await sb.rpc("tl_assess_admin_reset", { p_teacher: t.user_id }); if (x.error) return $("#ce", ov).textContent = x.error.message; ov.remove(); done(); };
+    $("#ca", ov).onclick = () => act("approved"); $("#cr", ov).onclick = () => act("rejected"); $("#cx", ov).onclick = () => ov.remove();
+  }
+  async function grid(t, page, q) {
+    const mn = $("#mn"), meta = TB.find(x => x[0] === t), pk = meta[2]; mn.innerHTML = '<p class="mut">جارٍ التحميل…</p>';
+    let r = await sb.from(t).select("*").order("created_at", { ascending: false }).range(page * PG, page * PG + PG - 1); if (r.error) r = await sb.from(t).select("*").range(page * PG, page * PG + PG - 1);
+    if (r.error) return mn.innerHTML = `<p class="err">${esc(r.error.message)}</p><p class="mut">شغّل supabase-admin.sql في Supabase أولًا.</p>`;
+    const rows = r.data || [], cols = rows[0] ? Object.keys(rows[0]) : [];
+    const AR = { id: "المعرّف", user_id: "معرّف المستخدم", teacher_id: "المعلم", parent_id: "ولي الأمر", student_id: "الطالب", full_name: "الاسم", name: "الاسم", email: "البريد", phone: "الهاتف", country: "الدولة", status: "الحالة", created_at: "تاريخ الإنشاء", updated_at: "آخر تحديث", amount: "المبلغ", kind: "النوع", title: "العنوان", subscription_plan: "الخطة", subscription_ends_at: "نهاية الاشتراك", paid: "مدفوع", notes: "ملاحظات", order_id: "رقم الطلب", cred_status: "حالة المؤهلات" };
+    const lab = c => AR[c] || c.replace(/_/g, " ");
+    const ST = { paid: ["ok", "مدفوع"], approved: ["ok", "معتمد"], active: ["ok", "نشط"], pending: ["wt", "قيد المراجعة"], rejected: ["no", "مرفوض"], failed: ["no", "فشل"] };
+    const cell = (c, v) => {
+      if (v == null || v === "") return '<span class="mut">—</span>';
+      if (typeof v === "boolean") return `<span class="pill ${v ? "ok" : "no"}">${v ? "نعم" : "لا"}</span>`;
+      if (typeof v === "object") return esc(JSON.stringify(v));
+      if (/status/.test(c)) { const t = ST[v]; return `<span class="pill ${t ? t[0] : ""}">${t ? t[1] : esc(v)}</span>`; }
+      if (/_at$|date/.test(c) && !isNaN(Date.parse(v))) return esc(dt(v));
+      if (/amount|price|total/.test(c) && !isNaN(v)) return `<b>${num(Number(v))}</b>`;
+      if (/^[0-9a-f]{8}-[0-9a-f-]{27}$/i.test(v)) return `<span class="id">${v.slice(0, 8)}…</span>`;
+      if (/^https?:\/\//.test(v)) return `<a href="${esc(v)}" target="_blank" rel="noopener">فتح الرابط</a>`;
+      return esc(String(v));
+    };
+    mn.innerHTML = `<div class="bar"><b>${meta[1]}</b><span class="cnt" id="ct"></span><input id="sq" type="search" placeholder="بحث في الصفحة الحالية…" value="${esc(q)}"><button id="ad">+ إضافة</button><button class="b2" id="csv">تصدير CSV</button><button class="b2" id="dn">كثافة العرض</button><button class="b2" id="pv"${page ? "" : " disabled"}>السابق</button><button class="b2" id="nx"${rows.length < PG ? " disabled" : ""}>التالي</button></div><div class="tw"><table><thead><tr><th>الإجراءات</th>${cols.map(c => `<th tabindex="0" data-c="${esc(c)}">${esc(lab(c))}</th>`).join("")}</tr></thead><tbody id="tbd"></tbody></table></div>${rows.length ? "" : '<p class="mut">لا توجد بيانات بعد. اضغط «إضافة» لإنشاء أول سجل.</p>'}`;
+    let key = null, dir = 1, shown = [];
+    const draw = () => {
+      const f = $("#sq").value.trim().toLowerCase();
+      shown = rows.map((x, i) => ({ x, i })).filter(({ x }) => !f || JSON.stringify(x).toLowerCase().includes(f));
+      if (key) shown.sort((a, b) => dir * String(a.x[key] ?? "").localeCompare(String(b.x[key] ?? ""), "ar", { numeric: true }));
+      $("#ct").textContent = `${num(shown.length)} سجل`;
+      $("#tbd").innerHTML = shown.map(({ x, i }) => `<tr><td class="act"><button class="b2" data-e="${i}">تعديل</button> <button class="bd" data-d="${i}">حذف</button>${PROF.includes(t) ? ` <button class="bd" data-u="${i}">حذف الحساب</button>` : ""}</td>${cols.map(c => `<td data-l="${esc(lab(c))}" title="${esc(typeof x[c] === "object" ? JSON.stringify(x[c]) : x[c] ?? "")}">${cell(c, x[c])}</td>`).join("")}</tr>`).join("");
+    };
+    draw(); $("#sq").oninput = draw; $("#pv").onclick = () => grid(t, page - 1, ""); $("#nx").onclick = () => grid(t, page + 1, ""); $("#ad").onclick = () => form(t, null, rows[0], pk, () => grid(t, page, ""));
+    mn.querySelectorAll("th[data-c]").forEach(h => { h.onclick = () => { dir = key === h.dataset.c ? -dir : 1; key = h.dataset.c; mn.querySelectorAll("th").forEach(o => o.removeAttribute("aria-sort")); h.setAttribute("aria-sort", dir > 0 ? "ascending" : "descending"); draw(); }; h.onkeydown = e => e.key === "Enter" && h.click(); });
+    $("#dn").onclick = () => mn.querySelector("table").classList.toggle("compact");
+    $("#csv").onclick = () => {
+      const q2 = v => { let s = v == null ? "" : typeof v === "object" ? JSON.stringify(v) : String(v); if (/^[=+\-@]/.test(s)) s = "'" + s; return `"${s.replace(/"/g, '""')}"`; };
+      const a = document.createElement("a"); a.href = URL.createObjectURL(new Blob(["\ufeff" + [cols.map(lab), ...shown.map(({ x }) => cols.map(c => x[c]))].map(r => r.map(q2).join(",")).join("\n")], { type: "text/csv" })); a.download = t + ".csv"; a.click();
+    };
+    const pkOf = x => Object.fromEntries(pk.map(k => [k, x[k]]));
+    $("#tbd").onclick = async e => {
+      const b = e.target.closest("button"); if (!b) return; const x = rows[+(b.dataset.e ?? b.dataset.d ?? b.dataset.u)];
+      if (b.dataset.e != null) form(t, x, x, pk, () => grid(t, page, $("#sq").value));
+      if (b.dataset.d != null && await TLUI.confirm({ tone: "danger", title: "حذف السجل", text: "سيتم حذف هذا السجل نهائيًا ولا يمكن التراجع.", ok: "حذف نهائي", cancel: "إلغاء" })) { const d = await sb.from(t).delete().match(pkOf(x)); d.error ? TLUI.error(d.error) : grid(t, page, ""); }
+      if (b.dataset.u != null && await TLUI.confirm({ tone: "danger", title: "حذف الحساب بالكامل", text: "سيتم حذف حساب الدخول وكل البيانات المرتبطة به نهائيًا.", ok: "حذف الحساب", cancel: "إلغاء" })) { const d = await sb.rpc("tl_admin_delete_user", { p_uid: x.user_id }); d.error ? TLUI.error(d.error) : grid(t, page, ""); }
+    };
+  }
+  function form(t, row, sample, pk, done) {
+    const keys = sample ? Object.keys(sample) : null, ov = document.createElement("div"); ov.className = "ov";
+    const inp = k => { const v = sample ? sample[k] : null, val = row ? row[k] : null, ro = row && pk.includes(k) || k === "created_at" && row, id = "f_" + k;
+      if (typeof v === "boolean") return `<select id="${id}"${ro ? " disabled" : ""}><option value="true"${val === true ? " selected" : ""}>نعم</option><option value="false"${val === false ? " selected" : ""}>لا</option></select>`;
+      if (v && typeof v === "object") return `<textarea id="${id}" rows="4" dir="ltr">${esc(val == null ? "" : JSON.stringify(val, null, 1))}</textarea>`;
+      const s = val == null ? "" : String(val); return String(s).length > 60 ? `<textarea id="${id}" rows="3"${ro ? " disabled" : ""}>${esc(s)}</textarea>` : `<input id="${id}" value="${esc(s)}"${ro ? " disabled" : ""}>`; };
+    ov.innerHTML = `<div class="md"><h3>${row ? "تعديل سجل" : "إضافة سجل"}</h3>${keys ? keys.map(k => `<label>${esc(k)}</label>${inp(k)}`).join("") : '<label>JSON للسجل الجديد</label><textarea id="raw" rows="8" dir="ltr">{}</textarea>'}<div class="err" id="fe"></div><div class="bar" style="margin-top:12px"><button id="sv">حفظ</button><button class="b2" id="cl">إلغاء</button></div></div>`; document.body.appendChild(ov);
+    $("#cl", ov).onclick = () => ov.remove();
+    $("#sv", ov).onclick = async () => {
+      try {
+        const o = {};
+        if (!keys) Object.assign(o, JSON.parse($("#raw", ov).value));
+        else keys.forEach(k => { const el = $("#f_" + k, ov), raw = el.value, v = sample[k], old = row ? row[k] : undefined; if (el.disabled) return;
+          let nv; if (typeof v === "boolean") nv = raw === "true"; else if (v && typeof v === "object") nv = raw.trim() ? JSON.parse(raw) : null; else if (typeof v === "number") { if (raw.trim() === "") nv = null; else { nv = Number(raw); if (isNaN(nv)) throw new Error(k + ": رقم غير صحيح"); } } else nv = raw === "" ? (v === null || old == null ? null : "") : raw;
+          if (row ? JSON.stringify(nv) !== JSON.stringify(old) : raw !== "" ) o[k] = nv; });
+        const r = row ? await sb.from(t).update(o).match(Object.fromEntries(pk.map(k => [k, row[k]]))) : await sb.from(t).insert(o);
+        if (r.error) throw r.error; ov.remove(); done();
+      } catch (e) { $("#fe", ov).textContent = e.message; }
+    };
+  }
+  (async () => { try { sb = await T.client(); const { data } = await sb.auth.getSession(); data.session ? gate(data.session.user) : login(); } catch (e) { app.innerHTML = `<p class="err" style="padding:20px">${esc(e.message)}</p>`; } })();
+})();
+</script><script src="tl-ui.js"></script><link rel="stylesheet" href="admin-ui.css"><script src="admin-ui.js"></script></body></html>

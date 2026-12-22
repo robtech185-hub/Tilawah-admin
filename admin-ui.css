@@ -1,0 +1,12 @@
+.top{padding:calc(10px + env(safe-area-inset-top,0px)) 14px 10px}
+.top b{font-size:1.05rem}#menu{font-size:1.3rem;padding:6px 12px}
+#tb.tabs{position:fixed;top:0;bottom:0;right:0;z-index:40;width:min(300px,84vw);display:block;overflow-y:auto;background:#061c42;color:#fff;padding:calc(14px + env(safe-area-inset-top,0px)) 12px 30px;transform:translateX(105%);transition:.25s;border:0}
+body.open #tb.tabs{transform:none;box-shadow:0 0 0 100vw #0008}
+#tb section{display:grid;gap:6px;margin:0 0 14px}#tb h6{color:#e8b84a;opacity:1}
+#tb.tabs button{width:100%;text-align:right;white-space:normal;background:#ffffff14;color:#fff}
+#tb.tabs button.on{background:#d9a02a;color:#2b1d00}#tb [hidden]{display:none}
+#tb #tl-sel{position:static!important;width:100%;color:#061c42}
+main{padding:14px 12px 30px}.grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+@media(min-width:700px){.grid{grid-template-columns:repeat(4,1fr)}}
+.st{position:relative;overflow:hidden;min-width:0}.card{overflow:hidden}
+.sw{display:none}
